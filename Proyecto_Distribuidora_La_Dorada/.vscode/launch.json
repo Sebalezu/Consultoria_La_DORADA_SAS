@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Iniciar La Dorada (backend + web)", "type": "node", "request": "launch",
+      "program": "${workspaceFolder}/backend/src/server.js", "cwd": "${workspaceFolder}/backend", "console": "integratedTerminal" }
+  ]
+}

@@ -1,0 +1,17 @@
+# PostgreSQL listo para usar:   docker compose up -d
+# Después:  cd backend && npm install && npm start
+services:
+  postgres:
+    image: postgres:16
+    container_name: la_dorada_pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: cuesta2016
+      POSTGRES_DB: la_dorada
+    ports:
+      - "5432:5432"
+    volumes:
+      - la_dorada_datos:/var/lib/postgresql/data
+volumes:
+  la_dorada_datos:

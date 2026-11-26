@@ -1,0 +1,13 @@
+{
+  "name": "distribuidora-la-dorada",
+  "version": "4.0.0",
+  "private": true,
+  "scripts": {
+    "instalar": "npm --prefix backend install && npm --prefix frontend install",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend run build && node -e \"const fs=require('fs');fs.rmSync('backend/public',{recursive:true,force:true});fs.cpSync('frontend/dist/frontend/browser','backend/public',{recursive:true})\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend start"
+  }
+}

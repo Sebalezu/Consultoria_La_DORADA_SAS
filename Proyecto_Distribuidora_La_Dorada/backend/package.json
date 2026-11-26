@@ -1,0 +1,21 @@
+{
+  "name": "distribuidora-la-dorada-backend",
+  "version": "4.0.0",
+  "description": "API REST + PostgreSQL para Distribuidora La Dorada S.A.S.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/capa2_persistencia/seed-cli.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.0"
+  }
+}
